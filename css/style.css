@@ -1,0 +1,779 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+    
+}
+
+ nav{
+    width: 100%;
+    height: 100vh;
+    background-image: url("../img/hero-bg.jpg");
+    background-size: cover;
+   
+ }
+ .container0{
+    width: 100%;
+    height: 100%;
+ background-color:rgba(0, 0, 0, .7)
+ }
+ .navlist{
+    list-style-type: none;
+    height: 12vh;
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    padding-right:90px ;
+
+ }
+ .navitem{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    float: left;
+    margin: 4vh 1vw 2px 1vw;
+    font-family: Poppins, sans-serif;
+   
+ }
+ .navitem:hover{
+   color: white;
+   border-bottom: 2px solid rgb(210, 66, 95);;
+ }
+ .space{
+    width: 38%;
+ }
+ .navlogo{
+    float: left;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 700;
+  font-family: "Nunito", sans-serif;
+
+ }
+ .subnavdiv{
+    padding-top: 25vh;
+    color: white;
+   
+ }
+ .navtitle{
+    font-size: 48px;
+    font-weight: 700;
+     font-family: "Nunito", sans-serif;
+ }
+ .navsub{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: Roboto, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+ }
+ .btnnav{
+    padding: 8px 45px ;
+    margin-top: 15px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid;
+   border-radius: 20px;
+ }
+ .btnnav:hover
+ {
+   background-color: rgb(228, 60, 92);
+
+   border: none;
+   color: white;
+ }
+ /* end of home */
+ /* start of about */
+.aboutdiv{
+   display: flex;
+
+}
+ .aboutbtn{
+   color: rgb(228, 60, 92);
+font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+font-size: 14px;
+font-weight: 700;
+line-height: 17px;
+background-color:rgba(254, 211, 219, 0.5);
+width: 90px;
+margin: auto;
+border-radius: 20px;
+ text-align: center;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+
+ }
+ .titaboutb{
+   font-family: "Nunito", sans-serif;
+   font-size: 34px;
+   font-weight: 700;
+ }
+ .titaboutr{
+   color:rgb(228, 60, 92) ;
+ }
+ .about1{
+   width: 43%;
+   text-align: left;
+   padding: 10px;
+   padding-right: 20px;}
+ .abouttit1{
+   font-size: 36px;
+   line-height: 45px;
+   font-family: "Nunito", sans-serif;
+   color: rgb(73, 60, 62);
+   font-weight: 700;
+
+ }
+ .aboutsub1{
+   font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+ font-size: 19px;
+line-height: 27px;
+color: rgb(68, 68, 68);}
+ .btnabout{
+   color:rgb(228, 60, 92) ;
+   border: 2px solid;
+   padding: 10px 40px;
+      border-radius: 30px;
+      background-color: white;
+      font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+     font-size: 18px;
+     font-weight: 600;
+ }
+ .btnabout:hover{
+   color: white;
+   background-color: rgb(228, 60, 92);
+ }
+ .about2{
+   text-align: left;
+   width: 32%;
+ }
+ .about21{
+   padding: 10px ;
+   padding-bottom: 25px;
+ }
+ .iconabout{
+   color: rgb(228, 60, 92);
+   font-size: 45px;
+   /* font-weight: 10; */
+ }
+.abouttit2{
+      font-family: "Nunito", sans-serif;
+      color: rgb(73, 60, 62);
+      line-height: 24px;
+      font-size: 21px;
+      padding-top: 12px;
+      font-weight: 700;
+
+}
+.serdiv2{
+   background-color: aqua;
+}
+.abouttit2:hover{
+      color: rgb(228, 60, 92);
+
+}
+.aboutsub2{
+font-family: "Nunito", sans-serif;
+font-size: 18px;
+color: rgb(133, 132, 132);
+padding-top: 7px;
+}
+/* end of about */
+/* start of services */
+
+.servicesbtn{
+   width: 130px;
+   height: 40px;
+   text-align: center;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   border-radius: 20px;
+   letter-spacing: 1px;
+}
+.iconser{
+   font-size: 30px;
+   padding-bottom: 15px;
+}
+.sertit{
+font-size: 22px;
+font-family: "Nunito", sans-serif;
+font-weight: 700;
+padding-bottom: 15px;
+padding-top: 5px;
+}
+.sersub{
+font-size: 16px;
+font-family: "Nunito", sans-serif;
+color: rgb(51, 48, 48);
+}
+
+.serdiv:hover{
+   background-color: rgb(228, 60, 92);
+   transition:  all 1s ease-in;
+
+color: white;
+.iconser{
+   color: white;
+}
+.sersub{
+   color: white;
+}
+.sertit{
+   color: white;
+}
+}
+.divrowser{
+   margin: auto;
+   text-align: center;
+   justify-content: center;
+   padding: 0px;
+   margin-left: 0px;
+}
+.icondiv5{
+   
+   font-weight: 500;
+   font-size: 16px;
+   border: 1px solid rgb(233, 229, 229);
+   margin-right: 26px;
+   text-align: center;
+   height: 70px;
+   margin-bottom: 23px;
+   padding: 5px 0px 10px 30px;
+   color: rgb(64, 63, 63);
+   text-align: left;
+  
+   
+}
+.iconser5{
+   font-size: 22px;
+   padding-right: 19px;
+   padding-top: 17px;
+}
+.icondiv5:hover{
+   color:rgb(228, 60, 92); 
+   border-color: rgb(228, 60, 92);
+}
+.fixedattachment{
+   height: 50vh;
+   background-image: url("../img/cta-bg.jpg");
+   background-size:cover;
+   background-attachment: fixed;
+   
+}
+.opcity{
+   background-color: rgba(0, 0, 0, .4);
+   height: 50vh;
+   color: white;
+   margin:auto;
+   justify-content: center;
+   text-align: center;
+   padding-top: 15vh;
+   font-size: 19px;
+   padding: 15vh 70px;
+   font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+   
+}
+.fixedattachment p {
+ 
+   font-size: 17px;
+}
+/* end of services */
+/* start of portfolio */
+.portbtn{
+   height: 37px;
+   width: 130px;
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   font-size: 14px;
+}
+.conpdiv1{
+   text-align: left;
+   width: 28%;
+   height: 105vh;
+   padding: 30px;
+   border-radius: 9px;
+   font-size: 17px;
+   color: rgb(87, 87, 87);
+}
+.tprice1{
+   font-family: 'Roboto', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+color: rgb(77, 77, 77);
+font-size: 19px;
+font-weight: 400;
+padding-top: 10%;
+}
+.iprice1{
+   font-size: 30px;
+   color: white;
+
+   
+}
+.diviconp1{
+background-color:rgb(228, 60, 92) ;
+   height: 70px;
+   width: 70px;
+   border-radius: 50%;
+}
+.diviconp2{
+     height: 80px;
+   width: 80px;
+}
+.outp2{
+   height: 85px;
+   width: 85px;
+background-color:rgba(228, 60, 92,.25) ;
+border-radius: 50%;
+
+
+}
+.outp22{
+  height: 95px;
+   width: 95px; 
+}
+.outp1{
+height: 100px;
+   width: 100px;
+background-color:rgba(242, 114, 138,.2) ;
+border-radius: 50%;
+
+}
+.outp21{
+   height: 110px;
+   width: 110px;
+}
+.pricered{
+   font-family: 'Nunito', sans-serif;
+   color: rgb(228, 60, 92);
+    font-size: 49px;
+    font-weight: 700;
+}
+.pricered2{
+   font-size: 55px;
+}
+.dolor{
+   font-size: 29px;
+}
+.dolor2{
+   font-size: 32px;
+}
+
+.delp1{
+   color:rgb(196, 190, 190);
+   line-height: 20px;
+   font-size: 17px;
+  font-family:' Roboto', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.btnbuy{
+   margin: auto;
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   width: 150px;
+   height: 44px;
+   font-size: 17px;
+   font-family: 'Nunito', sans-serif;
+   border-radius: 21px;
+   margin-top: 40px;
+   color: rgb(117, 114, 114);
+   font-weight: 600;
+   background-color: white;
+   border: 1px solid rgb(227, 225, 225);
+}
+.btnbuy:hover{
+   background-color: rgb(228, 60, 92);
+   color: white;
+}
+.conp2{
+   height: 120vh;
+   width: 31%;
+   border-radius: 18px;
+   border: 3.5px solid rgb(228, 60, 92);
+   font-size: 19px;
+  text-align: left;
+   color: rgb(87, 87, 87);
+ 
+}
+.tprice2{
+   font-size: 22px;
+}
+.btnbuy2{
+   width: 170px;
+   height: 48px;
+   border-radius: 24px;
+   font-size: 20px;
+}
+.subpricediv2{
+   padding-left: 48px;
+}
+.freques{
+   width: 300px;
+   height: 40px;
+}
+.quesansdiv{
+   justify-content: center;
+   margin: auto;
+ width: 70%;
+ border: 1px solid rgb(218, 214, 214);
+ align-items: center;
+ padding-left: 14px;
+ font-family: 'Nunito', sans-serif;
+ font-weight: 500;
+ border-radius: 6px;
+ justify-content: space-between;
+ transition: all 3s;
+ 
+}
+
+.ques{
+   width: 97%;
+}
+.ques:hover ,.arrow:hover{
+   color: rgb(228, 60, 92);
+}
+.arrow{
+   border: none;
+   background-color: white;
+   padding-right: 0px;
+   margin-right: 0px;
+  
+ 
+}
+.answer{
+   display: none;
+}
+.iconcon1{
+   font-size: 20px;
+   height: 47px;
+   width: 47px;
+   background-color: rgb(228, 60, 92);
+   justify-content: center;
+   text-align: center;
+   display: flex;
+   align-items: center;
+   border-radius: 50%;
+   color: white;
+   margin-right: 5px;
+}
+.cont1{font-size: 15px;}
+.conp1{
+   font-size: 14px;
+}
+.formcon{
+   padding-left: 150px;
+   width: 72%;
+
+}
+.diviconw{
+   width: 47%;
+   height: 44px;
+   border-radius: 3px;
+   border: .5px solid rgb(210, 207, 207);
+   margin-bottom: 30px;
+   padding-left: 10px;
+   color: rgb(210, 207, 207);
+}
+.in2{
+   margin-right: 41px;
+}
+.textare{
+   border: .5px solid rgb(210, 207, 207);
+
+}
+.diviconw:focus, .textare:focus{
+   outline-color:rgb(228, 60, 92) ;
+}
+.msg{
+   margin: auto;
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 20px;
+   width: 170px;
+   height: 45px;
+   border-radius: 25px;
+   background-color: rgb(228, 60, 92) ;
+   border: none;
+   font-weight: 400;
+   font-size: 18px;
+   color: white;
+}
+.msg:hover{
+      background-color: rgb(220, 80, 106) ;
+
+}
+/*team1*/
+.team1{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 50px;
+}
+.team1-head h3{
+    background-color: #FCEBEE;
+    color: #E43C5C;
+    padding: 10px 20px;
+    width: auto;
+    border-radius: 50px;
+    font-size: 13px;
+    margin-bottom: 20px;
+
+}
+.team1-text {
+   color: rgb(73, 60, 62);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+.team1-text span{
+   color: #E43C5C;
+}
+
+.team1-img{
+   position: relative;
+}
+.team1-img img{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.team1-img-logo{
+   display: flex;
+   position: absolute;
+   bottom: 0 ;
+   left: 0;
+   width: 100%;
+   justify-content:space-evenly ;
+   padding: 10px;
+   background-color:rgba(255, 255, 255);
+   opacity: 0;
+   transition: all 0.3s ease;
+}
+.team1-iteam:hover .team1-img-logo{
+opacity: 0.658;
+   
+}
+.team1-img-logo i{
+   color: #4C3C3F;
+   font-size: 20px;
+
+}
+.team1-img-logo i:hover{
+   color: #E43C5C;
+  
+
+}
+.team1-caption{
+   box-shadow: 4px 4px 5px rgba(0, 0, 0, 0.2);
+   padding: 10px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.team1-caption h4{
+   font-size:18px ;
+   color:color(srgb 0.266667 0.266667 0.266667 / 0.8);
+   font-weight:700 ;
+   font-family: "Nunito", sans-serif;
+}
+.team1-caption p{
+   font-size:13px ;
+   color:colorcolor(srgb 0.266667 0.266667 0.266667 / 0.6);
+   font-weight:400 ;
+   font-family: "Roboto", sans-serif;
+}
+/*team2*/
+.team2-caption{
+   position: absolute;
+   top: 0;
+   right: 0;
+   left: 0;
+   bottom: 0;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   background-color: rgba(0, 0, 0,0);
+   opacity: 0;
+   color: white; 
+   transition: all 0.3s ease;
+}
+.team2-caption:hover{
+  opacity: 1;
+   background-color: rgba(0, 0, 0,0.548)
+   
+}
+.team2-img-logo i{
+   color: white;
+   font-size: 20px;
+
+}
+.team2-img-logo i:hover{
+   color: #E43C5C;
+}
+/*-------------footer-----------*/
+
+footer{
+   padding: 40px 60px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   background-color: #060606;
+   justify-content: space-between;
+   margin-top: 30px;
+ 
+height:70vh;
+}
+.f1{
+   display: flex;
+   justify-content: center;
+}
+.icon-foot{
+   display: flex;
+   justify-content:space-between ;
+   width: 50%;
+}
+.icon-contian{
+   border: 2px solid #838383 ;
+   width: 40px;
+   height: 40px;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.icon-contian a{
+   color: #838383;
+}
+.icon-contian:hover a{
+   color: #E43C5C;
+}
+.icon-contian:hover{
+   border-color: #E43C5C;
+}
+.iteam-foot1 h2 a{
+   text-decoration: none;
+   color:#FFFFFF ;
+   font-family: "Nunito", sans-serif;
+   font-weight: 700;
+   font-size: 30px;
+  
+
+
+}
+.iteam-foot1 h2{
+    margin-bottom: 20px;
+}
+.iteam-foot1{
+   margin-right: 20px;
+}
+.iteam-foot1 p{
+ 
+   color:#FFFFFF ;
+   font-family: "Nunito", sans-serif;
+   font-weight: 400;
+   font-size: 14px;
+   margin-bottom: 10px;
+}
+.iteam-foot h3{
+   color:#FFFFFF ;
+   font-family: "Nunito", sans-serif;
+   font-weight: 700;
+   font-size: 16px;
+    
+   
+}
+.iteam-foot a{
+   color: #3d3d3d;
+   text-decoration: none;
+   font-family: "Roboto", sans-serif;
+   font-weight: 400;
+   font-size: 14px;
+   margin-top:5px;
+   margin-bottom: 5px;
+}
+.list{
+   display: flex;
+   flex-direction: column;
+   
+
+}
+.iteam-foot a:hover{
+   color: #E43C5C;
+}
+.iteam-foot4 h3 {
+
+color:#FFFFFF ;
+   font-family: "Nunito", sans-serif;
+   font-weight: 700;
+   font-size: 16px;
+}
+.iteam-foot4 p{
+   color:#dbd9d9 ;
+   font-family: "Nunito", sans-serif;
+   font-weight: 400;
+   font-size: 14px;
+   margin-bottom: 10px;
+}
+
+
+
+
+.f2{
+   background-color: #131313;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   padding: 20px;
+   width: 80%;
+}
+.f2 h4{
+   color:white ;
+   font-family: "Roboto", sans-serif;
+   font-weight: 700;
+   font-size: 14px;
+   margin-bottom: 10px;
+}
+.f2 p{
+    color:white ;
+   font-family: "Roboto", sans-serif;
+   font-weight: 400;
+   font-size: 13px;
+   margin-bottom: 10px;
+}
+.f2 a{
+   color:#E43C5C ;
+   text-decoration: none;
+}
+.f2 a:hover{
+   color: color(srgb 0.894118 0.235294 0.360784 / 0.75);
+}
+.up-icon{
+   display: none;
+   justify-content: center;
+   align-items: center;
+   background-color:#E43C5C ;
+   width: 40px;
+   height: 40px;
+   border-radius: 50%;
+   position: fixed;
+   right: 10px;
+   bottom: 10px;
+   
+}
+.up-icon i{
+   color: white;
+}
+.up-icon:hover{
+   background-color: #B7314B;
+}
+
+
+
